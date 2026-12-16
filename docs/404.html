@@ -6,9 +6,14 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta http-equiv="refresh" content="0; URL='https://seismology.harvard.edu'" />
-    <title>404 - redirect</title>
+    <title>Redirecting to seismology.harvard.edu</title>
+    <script>
+        location.replace("https://seismology.harvard.edu" + location.pathname + location.search + location.hash);
+    </script>
 </head>
 
-<body></body>
+<body>
+    <p>Redirecting to <a href="https://seismology.harvard.edu">seismology.harvard.edu</a>…</p>
+</body>
 
 </html>
